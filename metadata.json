@@ -1,0 +1,6 @@
+{
+  "name": "Romio AI",
+  "description": "A cute purple and pink 3D-style Gemini AI assistant with voice input/output, photo and document uploads, animated character, light/dark themes, and cloud-synced chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
